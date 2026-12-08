@@ -56,6 +56,7 @@ export default function Home(): ReactNode {
                 <li>✅ 根据地五：Spring 事务机制</li>
                 <li>✅ 根据地六：MyBatis</li>
                 <li>✅ 根据地七：Spring 缓存抽象</li>
+                <li>✅ 根据地八：缓存一致性与三大问题</li>
               </ul>
             </div>
           </div>
