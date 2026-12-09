@@ -57,6 +57,7 @@ export default function Home(): ReactNode {
                 <li>✅ 根据地六：MyBatis</li>
                 <li>✅ 根据地七：Spring 缓存抽象</li>
                 <li>✅ 根据地八：缓存一致性与三大问题</li>
+                <li>✅ 根据地九：Spring 事件机制</li>
               </ul>
               <p style={{fontSize: '0.9rem', color: 'var(--ifm-color-emphasis-600)'}}>
                 未来将扩展：中间件线 / 消息队列线 / 数据库线 / JVM 线 / Agent 开发线 / 其它语言线
