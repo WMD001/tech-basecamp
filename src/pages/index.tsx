@@ -33,7 +33,7 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={siteConfig.title}
-      description="Java 技能根据地 —— 一块一块造根据地，从知其然到知其所以然">
+      description="技术根据地 —— 一块一块造根据地，从知其然到知其所以然">
       <HomepageHeader />
       <main>
         <div className="container" style={{padding: '2rem 0'}}>
@@ -47,7 +47,7 @@ export default function Home(): ReactNode {
               </p>
             </div>
             <div className="col col--6">
-              <h2>当前进度</h2>
+              <h2>当前进度 · Spring 框架线</h2>
               <ul>
                 <li>✅ 根据地一：Spring Boot 自动装配</li>
                 <li>✅ 根据地二：Spring Bean 生命周期</li>
@@ -58,6 +58,9 @@ export default function Home(): ReactNode {
                 <li>✅ 根据地七：Spring 缓存抽象</li>
                 <li>✅ 根据地八：缓存一致性与三大问题</li>
               </ul>
+              <p style={{fontSize: '0.9rem', color: 'var(--ifm-color-emphasis-600)'}}>
+                未来将扩展：中间件线 / 消息队列线 / 数据库线 / JVM 线 / Agent 开发线 / 其它语言线
+              </p>
             </div>
           </div>
         </div>

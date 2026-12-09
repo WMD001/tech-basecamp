@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Java 技能根据地',
+  title: '技术根据地',
   tagline: '一块一块造根据地，从知其然到知其所以然',
   favicon: 'img/favicon.ico',
 
@@ -60,9 +60,9 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
-      title: 'Java 技能根据地',
+      title: '技术根据地',
       logo: {
-        alt: 'Java 技能根据地',
+        alt: '技术根据地',
         src: 'img/logo.svg',
       },
       items: [
