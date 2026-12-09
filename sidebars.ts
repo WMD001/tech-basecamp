@@ -8,6 +8,7 @@ const sidebars: SidebarsConfig = {
   basecampSidebar: [
     '01-423ac12a',
     '02-423ac12a',
+    'contributing',
     {
       type: 'category',
       label: 'Spring 框架线',
